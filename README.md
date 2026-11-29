@@ -22,7 +22,7 @@ I'm an undergraduate researcher at [PNU Graphics & Geometric Processing Lab](htt
 
 ### Honorable mention
 - **2026 AI 지역문제해결 창업경진대회** (UNIST, 울산시) - ✨ *최종 결선 진출*
-- **2026 PNU X Upstage Document AI Challenge** (부산대학교, Upstage) ✨ *본선 진출* 
+- **2025 PNU X Upstage Document AI Challenge** (부산대학교, Upstage) ✨ *본선 진출* 
 
 ### Participation
 - **2026 PNU Sketch-Up 창업 해커톤** (부산대학교)
