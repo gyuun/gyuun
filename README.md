@@ -19,11 +19,14 @@ I'm an undergraduate researcher at [PNU Graphics & Geometric Processing Lab](htt
 - **2026 모두의 창업 대학리그**  (창업진흥원) - 🏆 **우수상** *모두의창업 2기 2라운드 진출*
 - **2026 제 7회 PNU 창의융합 AI 해커톤** (부산대학교) - 🥇 **대상** *부산대학교 총장상*
 - **2025 제 4회 부산대학교 메디컬 해커톤 경진대회** (부산대학교) - 🥈 **최우수상** *부산대학교 산학협력단장상*
+
 ### Honorable mention
 - **2026 AI 지역문제해결 창업경진대회** (UNIST, 울산시) - ✨ *최종 결선 진출*
 - **2026 PNU X Upstage Document AI Challenge** (부산대학교, Upstage) ✨ *본선 진출* 
 
 ### Participation
+- **2026 PNU Sketch-Up 창업 해커톤** (부산대학교)
+- **2026 PNU 앵커톤** (부산대학교)
 - **2026 NHN Game × AI Hackathon** (NHN)
 - **2026 제5회 영천시 공공데이터·AI 활용 창업 경진대회** (영천시)
 - **2025 KB-AI Challenge** (KB)
