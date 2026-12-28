@@ -12,6 +12,11 @@ I'm an undergraduate researcher at [PNU Graphics & Geometric Processing Lab](htt
 - **부산대학교 그래픽스 및 기하처리 연구실**: 학부연구생 (2025.11 ~ )
 - **엔지엘(주)**: 인턴 (2025.7 ~ 2025.8)
 
+## Open Source
+<a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3Agyuun">
+  <img src="./assets/orca-contributor.svg" width="280" alt="Orca Contributor" />
+</a>
+
 ## Recognition
 - **2026 AI·SW 인재페스티벌** (과학기술정보통신부) - 🎖️ **후원기업상** *포티투마루*
 - **2026 캡스톤디자인(졸업과제) - *데이터베이스·그래픽스 및 비젼 분과***  (부산대학교) - 🥈 **은상** *부산대학교 정보컴퓨터공학부장상*
