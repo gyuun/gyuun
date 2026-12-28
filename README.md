@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Tae-gyun Kim
+## Hi there 👋 I'm Tae-gyun Kim 
 
 I'm an undergraduate researcher at [PNU Graphics & Geometric Processing Lab](https://sites.google.com/view/pnu-gngp), Pusan National University, researching on Text-to-CAD
 
@@ -9,10 +9,10 @@ I'm an undergraduate researcher at [PNU Graphics & Geometric Processing Lab](htt
 - Computer graphics & Geometric processing
 
 ## Experience
-- **부산대학교 그래픽스 및 기하처리 연구실**: 학부연구생 (2025.11 ~ )
-- **엔지엘(주)**: 인턴 (2025.7 ~ 2025.8)
+- **PNU Graphics & Geometric Processing Lab**: Undergraduate researcher (2025.11 ~ )
+- **NGL Inc.**: Internship (2025.7 ~ 2025.8)
 
-## Open Source
+## Contributions
 <div align="center">
   <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3Agyuun">
     <img src="./assets/orca-contributor.svg" width="220" alt="Orca Contributor" />
